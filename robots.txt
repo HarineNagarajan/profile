@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://harinenagarajan2000.github.io/sitemap.xml
