@@ -63,6 +63,7 @@
       const data=JSON.parse(schema.textContent);
       data.inLanguage=document.documentElement.lang;
       data.mainEntity.description=current.description;
+      data.mainEntity.jobTitle=document.documentElement.lang==='fr'?'Assistante comptable':'Accounting Assistant';
       schema.textContent=JSON.stringify(data);
     }
   }

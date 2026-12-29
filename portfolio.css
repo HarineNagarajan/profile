@@ -194,10 +194,6 @@ footer{background:#261936;color:#fff}
 .skillsGrid p{font-size:1.02rem;margin-bottom:16px}
 .skillsGrid article>span{display:block;color:var(--deep);margin-top:auto;font-size:.95rem;font-weight:600;line-height:1.55}
 #services{border-top:1px solid var(--line)}
-.honour{display:flex;gap:22px;align-items:center;padding:26px 30px;background:var(--light);border-left:3px solid #9564c3;border-radius:0 10px 10px 0;margin:0 0 36px}
-.honour .award{flex:none;width:39px;height:49px;stroke-width:1.45;color:var(--purple)}
-.honour h3{margin:6px 0 4px;font-size:clamp(1.19rem,1.5vw,1.4rem)}
-.honour p{font-size:1rem}
 @media(max-width:1040px){
   .desktop{gap:16px;margin-left:0}
   .skillsGrid{gap:3%}
@@ -214,11 +210,6 @@ footer{background:#261936;color:#fff}
   .skillArt .icon{width:25px;height:25px}
   .skillsGrid h3{margin:0;align-self:center}
   .skillsGrid p,.skillsGrid article>span{grid-column:1/-1;margin:0}
-  .honour{padding:21px 18px;gap:12px;align-items:flex-start;margin-bottom:25px}
-  .honour .award{width:28px;height:35px}
-  .honour .small{font-size:.8rem;letter-spacing:.065em}
-  .honour h3{font-size:1.15rem;line-height:1.35}
-  .honour p{font-size:.95rem}
 }
 
 /* The preference remains optional, with no modal covering the profile. */
@@ -243,14 +234,11 @@ footer{background:#261936;color:#fff}
 .training strong{color:var(--ink);font-weight:600;line-height:1.32}
 .training small{display:block;font-size:.94rem;color:var(--body);font-weight:400;margin-top:3px}
 .training span{line-height:1.48}
-.honour .honourList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;flex:1}
-.honour .honourList h3{font-size:1.13rem;line-height:1.35}
-.honour .honourList p{font-size:.95rem}
 @media(max-width:850px){
- .honour .honourList{grid-template-columns:minmax(0,1fr)}
- .honour{align-items:flex-start}
  .training li{grid-template-columns:3rem minmax(0,1fr);gap:5px 16px}
  .training li span{grid-column:2}
 }
 @media(max-width:760px){.studies{grid-template-columns:1fr;gap:26px;margin-block:26px}.training li{padding-block:15px}.training small{line-height:1.45}}
-@media(max-width:400px){.training li{gap:4px 10px}.honour{padding-inline:13px}.honour .award{display:none}.buttons .btn{font-size:.92rem;padding:12px 13px}.quick{flex-wrap:wrap}}
+@media(max-width:400px){.training li{gap:4px 10px}.buttons .btn{font-size:.92rem;padding:12px 13px}.quick{flex-wrap:wrap}}
+
+.bottom a{padding-block:8px}
