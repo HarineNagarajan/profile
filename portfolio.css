@@ -230,3 +230,27 @@ footer{background:#261936;color:#fff}
 .switch{display:inline-flex;justify-content:center;align-items:center;min-height:44px;min-width:30px}
 .lang a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 @media (max-width:380px){.lang .switch{min-width:26px}}
+
+/* Keep the field of study, the institution and the scope of each course together. */
+.studies{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 6%;margin-bottom:36px}
+.studies p{margin:14px 0 0}
+.training{border-top:1px solid var(--line);margin:0 0 32px;padding-top:23px}
+.training h3{color:var(--purple);font-size:1.2rem;margin-bottom:12px}
+.training ul{list-style:none;padding:0;margin:0}
+.training li{display:grid;grid-template-columns:4.3rem minmax(0,.95fr) minmax(0,1.3fr);gap:10px 24px;margin:0;align-items:baseline;padding:18px 0;font-size:1rem}
+.training li+li{border-top:1px solid var(--line)}
+.training time{color:var(--deep);font-weight:600;font-variant-numeric:tabular-nums}
+.training strong{color:var(--ink);font-weight:600;line-height:1.32}
+.training small{display:block;font-size:.94rem;color:var(--body);font-weight:400;margin-top:3px}
+.training span{line-height:1.48}
+.honour .honourList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;flex:1}
+.honour .honourList h3{font-size:1.13rem;line-height:1.35}
+.honour .honourList p{font-size:.95rem}
+@media(max-width:850px){
+ .honour .honourList{grid-template-columns:minmax(0,1fr)}
+ .honour{align-items:flex-start}
+ .training li{grid-template-columns:3rem minmax(0,1fr);gap:5px 16px}
+ .training li span{grid-column:2}
+}
+@media(max-width:760px){.studies{grid-template-columns:1fr;gap:26px;margin-block:26px}.training li{padding-block:15px}.training small{line-height:1.45}}
+@media(max-width:400px){.training li{gap:4px 10px}.honour{padding-inline:13px}.honour .award{display:none}.buttons .btn{font-size:.92rem;padding:12px 13px}.quick{flex-wrap:wrap}}
